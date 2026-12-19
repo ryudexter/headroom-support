@@ -16,7 +16,9 @@ Email **[zcengel@yahoo.com](mailto:zcengel@yahoo.com)**. Say which iPhone and iO
 
 **I use iCloud Photos. Does deleting free space on my iPhone?** With Optimize iPhone Storage on, your iPhone keeps smaller versions and the originals live in iCloud. Deleting frees iCloud space, and less on the iPhone. Headroom tells you when that's the case.
 
-**Which photo does Headroom keep from a group?** Your favorite or your edit if there is one. For copies, the highest-quality one, then the original. For similar shots, the sharpest, the one with eyes open, or the best overall. Tap any photo in a group to change what gets deleted.
+**Which photo does Headroom suggest keeping from a group?** Your favorite or your edit if there is one. For copies, the highest-quality one, then the original. For similar shots, the sharpest, the one with eyes open, or the best overall. It's only a suggestion: nothing is deleted unless you mark it.
+
+**How do I compare duplicates?** Tap Compare on a group to see the copies large, zoom in, and choose Keep or Delete for each one. You can also check Delete under a photo in the list. Then tap the Delete button at the bottom, and iOS asks you to confirm.
 
 **Will Headroom ever delete a favorite?** Never on its own suggestion. You can still choose one yourself.
 
